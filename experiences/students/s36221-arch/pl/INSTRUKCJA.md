@@ -155,8 +155,9 @@ Ograniczenia:
 - Wersja 0.1 (stała prędkość, bez sterowania): autor uruchomił ją 09.12.2026. Uwagi: auto ruszało za wolno, a napisy powinny znikać. Na tej podstawie powstała jazda sterowana przez gracza.
 - Wersja 0.5: autor uruchomił ją 17.12.2026. Uwagi: ogólnie dobrze, ale zbieranie było za łatwe, obiekty leżały za blisko siebie, jazda mogła być dynamiczniejsza, a auta zachowywały się nienaturalnie. Na tej podstawie powstała wersja 0.6.
 - Wersja 0.6: autor uruchomił ją 17.12.2026. Uwagi: ogólnie dobrze, ale nadal za mało dynamicznie, a szlak kulek był zbyt przewidywalny (prowadził prosto do kolejnego kryształu). Na tej podstawie powstała wersja 0.7 (losowe szlaki, delfin, szybsza jazda, nowa muzyka, dźwięki i efekty).
-- Wersja 0.7: autor uruchomił ją 18.12.2026 przed wysłaniem na gałąź projektu.
-  - Desktop i VR: uruchomione przez autora 18.12.2026; urządzenie i wynik do uzupełnienia (bez raportu nie wpisuję „zaliczono”)
+- Wersja 0.7:
+  - Desktop: ZALICZONO (monitor, Vizard 8.3.1 na licencji Free, 18.12.2026, test autora)
+  - VR: NIE TESTOWANO (planowane: Meta Quest 2 przez Link)
   - BIOPAC: NIE TESTOWANO (`MARKER_MODE = 'OFF'`)
   - Pełne 300 s: NIE TESTOWANO (wymaga licencji pełnej lub Lite)
 - Kontrola automatyczna bez Vizarda (18.12.2026):

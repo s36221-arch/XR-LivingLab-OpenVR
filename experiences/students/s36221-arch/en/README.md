@@ -155,8 +155,9 @@ Limitations:
 - Version 0.1 (constant speed, no controls): run by the author on 2026-12-09. Notes: the car started too slowly and the texts should disappear. This led to player-controlled driving.
 - Version 0.5: run by the author on 2026-12-17. Notes: good overall, but collecting was too easy, objects were too close to each other, the drive could be more dynamic and the cars behaved unnaturally. This led to version 0.6.
 - Version 0.6: run by the author on 2026-12-17. Notes: good overall, but still not dynamic enough, and the orb trail was too predictable (it led straight to the next crystal). This led to version 0.7 (random trails, the dolphin, faster driving, new music, sounds and effects).
-- Version 0.7: run by the author on 2026-12-18 before it was pushed to the project branch.
-  - Desktop and VR: run by the author on 2026-12-18; device and result still to be filled in (no "passed" without a report)
+- Version 0.7:
+  - Desktop: PASSED (monitor, Vizard 8.3.1 on the Free licence, 2026-12-18, author's test)
+  - VR: NOT TESTED (planned: Meta Quest 2 via Link)
   - BIOPAC: NOT TESTED (`MARKER_MODE = 'OFF'`)
   - Full 300 s: NOT TESTED (needs a full or Lite licence)
 - Automated check without Vizard (2026-12-18):
